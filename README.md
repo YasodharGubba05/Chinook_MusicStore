@@ -1,25 +1,3 @@
-<h1 align="center">🎵 Chinook Music Store Analysis | SQL + Data Analytics Project</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AUTHOR-YASODHAR_GUBBA-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/INSTITUTE-NEWTON_SCHOOL-yellow?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQL-MYSQL-blue?style=for-the-badge&logo=mysql" />
-  <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/YasodharGubba05/Chinook_MusicStore">
-    <img src="https://img.shields.io/badge/GITHUB-CHINOOK_MUSICSTORE-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TABLES-11-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/CUSTOMERS-59-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/TRACKS-3503-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/COUNTRIES-24-red?style=flat-square" />
-</p>
-
 
 <h1 align="center">🎵 Chinook Music Store Analysis | SQL + Data Analytics Project</h1>
 
